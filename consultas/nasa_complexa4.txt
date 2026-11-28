@@ -1,0 +1,4 @@
+KEY|threat_category|OH_NO
+KEY|absolute_magnitude|
+KEY|asteroid_designation|2023 BU
+KEY|close_approach_date|2020-01-01 00:54:00

@@ -1,0 +1,4 @@
+# Datasets e consultas sao lidos byte a byte (offsets, hashes, CRLF e
+# Windows-1252): o git nunca deve converter quebras de linha nem codificacao.
+dados/** -text
+consultas/** -text

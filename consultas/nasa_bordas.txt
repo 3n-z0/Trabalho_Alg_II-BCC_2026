@@ -1,0 +1,7 @@
+# Casos de borda (busca simples em year):
+# chave existente, repetida, inexistente e valor que nao e inteiro
+KEY|year|2050
+KEY|year|2050
+KEY|year|1999
+KEY|year|abc
+KEY|year|2099

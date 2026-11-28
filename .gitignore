@@ -1,0 +1,15 @@
+# Compilacao (make gera de novo)
+obj/
+trabalho
+tests/teste_base
+tests/teste_arvores
+tests/tmp_*
+tests/tmp_busca/
+
+# Gerados pelo programa (os testes reconstroem a partir dos datasets)
+indices/*.idx
+indices/*.tmp
+resultados/*.csv
+
+# macOS
+.DS_Store
