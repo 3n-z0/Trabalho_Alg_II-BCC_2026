@@ -230,8 +230,10 @@ dados/        os dois datasets
 consultas/    arquivos de consulta de exemplo
 indices/      indices gerados (ignorados pelo git)
 resultados/   saidas das buscas (ignoradas pelo git)
-scripts/      scripts dos experimentos
+exemplos/     saidas de exemplo da entrega e o script que as gera
 ```
+
+Os scripts, dados e análises dos experimentos ficam no pacote da parte 4 da entrega (`parte4_dados_experimentais/`), fora deste repositório.
 
 Para um dataset novo basta criar o seu esquema (`LEITOR_TIPO`, como em `leitor_sti.c`) e registrá-lo em `leitor.c`; para uma árvore nova, implementar `ARVORE_OPS` e registrá-la em `arvore.c`.
 
@@ -245,6 +247,12 @@ Para um dataset novo basta criar o seu esquema (`LEITOR_TIPO`, como em `leitor_s
 ## Exemplos
 
 Executados com os arquivos de `dados/` e as consultas de `consultas/`. Os tempos (`*_MS`) foram omitidos porque variam a cada execução; das saídas são mostradas as primeiras linhas.
+
+As saídas completas desses comandos estão em [`exemplos/`](exemplos/): para cada um, as métricas impressas (`*.txt`, com o comando na primeira linha e os tempos) e o CSV exportado (`*.csv`). Para gerá-las de novo, depois de `make`:
+
+```bash
+sh exemplos/gerar.sh
+```
 
 ### NASA
 
@@ -452,6 +460,6 @@ AC;ENTRADA;VISITANTE;VENEZUELA;7
 
 ## Observações
 
-- **Pior caso da ABB:** indexar `close_approach_date` da NASA (89.094 chaves distintas, já em ordem cronológica no arquivo) com a ABB leva cerca de 70 s e quase 4 bilhões de comparações; com AVL ou rubro-negra, cerca de 50 ms.
+- **Pior caso da ABB:** indexar `close_approach_date` da NASA (89.094 chaves distintas, já em ordem cronológica no arquivo) com a ABB leva cerca de 70 s e quase 4 bilhões de comparações; com AVL ou rubro-negra, cerca de 40 a 60 ms (médias de dez repetições na parte experimental).
 - **Custo de disco:** na indexação, ler o CSV (`READ_MS`, ~550 ms na NASA) custa muito mais que inserir na árvore (`BUILD_MS`, ~5–60 ms); na busca, ler os registros (`FETCH_MS`) domina o tempo das árvores (`SEARCH_MS`). Por isso esses tempos são medidos separadamente.
 - **Índice parcial:** um índice criado com `--limit N` cobre só os N primeiros registros; a busca com ele só encontra registros desse trecho.

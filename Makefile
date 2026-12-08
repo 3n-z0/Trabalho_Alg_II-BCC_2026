@@ -34,7 +34,7 @@ tests/%: tests/%.c $(OBJ_LIB)
 teste: $(TESTES)
 	@for t in $(TESTES); do echo "== $$t"; ./$$t || exit 1; done
 
-# Busca ponta a ponta contra o oraculo de forca bruta (~10 s).
+# Busca ponta a ponta contra o oraculo de forca bruta (~15 s).
 teste-busca: $(EXEC)
 	./tests/teste_busca.sh
 

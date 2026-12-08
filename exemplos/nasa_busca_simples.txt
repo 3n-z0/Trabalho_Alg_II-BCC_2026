@@ -1,0 +1,20 @@
+$ ./trabalho --mode search --reader nasa --input dados/asteroids.csv --index indices/ano.avl.idx --query consultas/nasa_anos.txt --output exemplos/nasa_busca_simples.csv
+STATUS=OK
+INDEX_COUNT=1
+QUERY_KEYS=2
+SEARCH_COMPARISONS=10
+MATCHED_OFFSETS=2137
+OUTPUT_RECORDS=2137
+LOAD_INDEX_MS=3.931
+SEARCH_MS=0.000
+FETCH_MS=12.294
+WRITE_MS=0.339
+TOTAL_MS=17.427
+SEARCH_TYPE=simples
+TREES=avl
+KEYS=year
+FOUND_KEYS=2
+DUPLICATES_REMOVED=0
+UNION_MS=0.020
+VERIFY_MS=0.057
+DATA_HASH_CHECKED=0

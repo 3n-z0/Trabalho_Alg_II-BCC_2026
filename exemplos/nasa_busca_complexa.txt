@@ -1,0 +1,20 @@
+$ ./trabalho --mode search --reader nasa --input dados/asteroids.csv --index indices/ano.avl.idx --index indices/sentry.rb.idx --query consultas/nasa_multiplas.txt --output exemplos/nasa_busca_complexa.csv
+STATUS=OK
+INDEX_COUNT=2
+QUERY_KEYS=2
+SEARCH_COMPARISONS=8
+MATCHED_OFFSETS=6383
+OUTPUT_RECORDS=6306
+LOAD_INDEX_MS=7.670
+SEARCH_MS=0.000
+FETCH_MS=44.026
+WRITE_MS=0.754
+TOTAL_MS=53.210
+SEARCH_TYPE=complexa
+TREES=avl,rubro_negra
+KEYS=year,on_sentry_list
+FOUND_KEYS=2
+DUPLICATES_REMOVED=77
+UNION_MS=0.161
+VERIFY_MS=0.061
+DATA_HASH_CHECKED=0

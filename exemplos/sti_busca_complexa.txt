@@ -1,0 +1,20 @@
+$ ./trabalho --mode search --reader sti --input dados/sti.csv --index indices/nacionalidade.avl.idx --index indices/uf.abb.idx --index indices/total.rb.idx --query consultas/sti_multiplas.txt --output exemplos/sti_busca_complexa.csv
+STATUS=OK
+INDEX_COUNT=3
+QUERY_KEYS=4
+SEARCH_COMPARISONS=42
+MATCHED_OFFSETS=407
+OUTPUT_RECORDS=389
+LOAD_INDEX_MS=1.890
+SEARCH_MS=0.001
+FETCH_MS=0.631
+WRITE_MS=0.245
+TOTAL_MS=3.974
+SEARCH_TYPE=complexa
+TREES=avl,abb,rubro_negra
+KEYS=NACIONALIDADE,UF_ATENDIMENTO,TOTAL
+FOUND_KEYS=4
+DUPLICATES_REMOVED=18
+UNION_MS=0.023
+VERIFY_MS=0.070
+DATA_HASH_CHECKED=0

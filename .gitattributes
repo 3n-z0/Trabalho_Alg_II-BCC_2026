@@ -2,3 +2,4 @@
 # Windows-1252): o git nunca deve converter quebras de linha nem codificacao.
 dados/** -text
 consultas/** -text
+exemplos/** -text

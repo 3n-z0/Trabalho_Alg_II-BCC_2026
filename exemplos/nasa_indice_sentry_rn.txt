@@ -1,0 +1,16 @@
+$ ./trabalho --mode index --reader nasa --input dados/asteroids.csv --tree rubro_negra --key on_sentry_list --index indices/sentry.rb.idx --limit 0
+STATUS=OK
+TREE=rubro_negra
+KEY=on_sentry_list
+INPUT_RECORDS=89227
+INDEXED_RECORDS=89227
+DISTINCT_KEYS=2
+TREE_HEIGHT=2
+INSERT_COMPARISONS=94461
+ROTATIONS=0
+RECOLORS=1
+BUILD_MS=3.925
+SAVE_INDEX_MS=5.653
+READ_MS=551.089
+INVALID_KEYS=0
+TOTAL_MS=560.754

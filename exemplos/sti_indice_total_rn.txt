@@ -1,0 +1,16 @@
+$ ./trabalho --mode index --reader sti --input dados/sti.csv --tree rubro_negra --key TOTAL --index indices/total.rb.idx
+STATUS=OK
+TREE=rubro_negra
+KEY=TOTAL
+INPUT_RECORDS=11683
+INDEXED_RECORDS=11683
+DISTINCT_KEYS=823
+TREE_HEIGHT=12
+INSERT_COMPARISONS=75995
+ROTATIONS=502
+RECOLORS=1929
+BUILD_MS=1.074
+SAVE_INDEX_MS=1.271
+READ_MS=13.422
+INVALID_KEYS=0
+TOTAL_MS=15.894

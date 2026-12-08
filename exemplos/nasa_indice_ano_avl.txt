@@ -1,0 +1,16 @@
+$ ./trabalho --mode index --reader nasa --input dados/asteroids.csv --tree avl --key year --index indices/ano.avl.idx --limit 0
+STATUS=OK
+TREE=avl
+KEY=year
+INPUT_RECORDS=89227
+INDEXED_RECORDS=89227
+DISTINCT_KEYS=81
+TREE_HEIGHT=7
+INSERT_COMPARISONS=431879
+ROTATIONS=74
+RECOLORS=0
+BUILD_MS=5.091
+SAVE_INDEX_MS=5.757
+READ_MS=559.442
+INVALID_KEYS=0
+TOTAL_MS=570.388

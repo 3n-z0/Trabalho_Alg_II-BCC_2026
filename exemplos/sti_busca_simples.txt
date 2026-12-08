@@ -1,0 +1,20 @@
+$ ./trabalho --mode search --reader sti --input dados/sti.csv --index indices/uf.abb.idx --query consultas/sti_ufs.txt --output exemplos/sti_busca_simples.csv
+STATUS=OK
+INDEX_COUNT=1
+QUERY_KEYS=2
+SEARCH_COMPARISONS=22
+MATCHED_OFFSETS=330
+OUTPUT_RECORDS=330
+LOAD_INDEX_MS=0.546
+SEARCH_MS=0.001
+FETCH_MS=0.422
+WRITE_MS=0.300
+TOTAL_MS=1.501
+SEARCH_TYPE=simples
+TREES=abb
+KEYS=UF_ATENDIMENTO
+FOUND_KEYS=2
+DUPLICATES_REMOVED=0
+UNION_MS=0.003
+VERIFY_MS=0.028
+DATA_HASH_CHECKED=0
